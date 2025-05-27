@@ -10,7 +10,7 @@ persiste os dados em um banco **MongoDB**, e disponibiliza as informações por 
 
 ## 🔧 Tecnologias Utilizadas
 
-- Java 17
+- Java 21
 - Spring Boot
   - Spring Web
   - Spring Data MongoDB
