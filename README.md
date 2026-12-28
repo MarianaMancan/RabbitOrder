@@ -6,7 +6,7 @@ persiste os dados em um banco **MongoDB**, e disponibiliza as informações por 
 
 ## Arquitetura
 
-![Arquitetura do sistema] ![alt text](<arquitetura.png>)
+![Arquitetura do sistema](arquitetura.png)
 
 ## 🔧 Tecnologias Utilizadas
 
@@ -26,11 +26,13 @@ persiste os dados em um banco **MongoDB**, e disponibiliza as informações por 
 
 1. Suba o MongoDB e RabbitMQ com Docker:
    ```bash
+   cd orderms/local
    docker-compose up -d
    ```
 
 2. Rode a aplicação Spring Boot:
    ```bash
+   cd ..
    ./mvnw spring-boot:run
    ```
 
